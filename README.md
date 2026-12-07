@@ -28,7 +28,7 @@ Every guide is a single page you can search, save and read offline. Every tool r
 |---|---|---|
 | Guide | [PAN-OS Field Reference](https://realcyberjay-crypto.github.io/Palo_Alto_Troubleshooting_Guide/) | Concepts, commands, configuration and troubleshooting for PAN-OS |
 | Runbook | [PAN-OS Upgrade](https://realcyberjay-crypto.github.io/Palo_Alto_Upgrade_Guide/) | HA and standalone upgrades with CLI and GUI paths |
-| Design | [Zone Topology & Rule Builder](https://realcyberjay-crypto.github.io/firewall-zone-planner/) | Builds a least-privilege, App-ID aware policy from your tiers; CSV export |
+| Design | [Network Design Studio](https://realcyberjay-crypto.github.io/firewall-zone-planner/) | Network designer + firewall rule builder: 30 templates (SD-WAN, MPLS, Zscaler, load balancers, cloud), least-privilege policy export for PAN-OS / FortiGate / Check Point, Word HLD, glossary |
 
 ### Fortinet
 
